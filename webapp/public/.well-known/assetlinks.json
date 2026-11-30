@@ -5,7 +5,9 @@
       "namespace": "android_app",
       "package_name": "com.monserrat.netcheck",
       "sha256_cert_fingerprints": [
-        "REPLACE_WITH_GOOGLE_PLAY_APP_SIGNING_SHA256_FINGERPRINT"
+        "88:87:1C:BD:07:B3:BE:E0:1C:26:C0:99:0D:22:44:77:46:9A:A8:AA:3C:E3:9D:E2:E5:B9:E8:A4:F8:C6:91:D5",
+        "42:1E:BB:0A:BB:84:39:15:3B:72:89:FB:7C:8B:6B:A0:6E:38:BF:89:FF:E8:0B:F2:89:CD:55:46:05:A2:60:C2",
+        "0B:1C:7D:D1:84:C8:22:D1:DF:65:0B:D8:7D:47:D1:65:4C:5E:E7:A9:B0:25:14:64:DA:D3:B3:05:7D:10:D1:5A"
       ]
     }
   }
